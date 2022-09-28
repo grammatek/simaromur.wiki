@@ -1,8 +1,2 @@
-## Step 1 in setting up Símarómur
-
-### Follow the instructions on the image. TODO: move image URL from temporary link to permanent in repo.
-
-![Setup Simaromur](https://i.ibb.co/WKTpkn8/Leita-u-Play-Store-eftir-S-mar-mur.png)
-
-
-## TODO: link to next wiki step 
+## Setting up and using Símarómur
+[Step 1 - Install and select as text-to-speech (TTS) engine ](https://github.com/grammatek/simaromur/wiki/Setting-up-S%C3%ADmar%C3%B3mur-1-3)

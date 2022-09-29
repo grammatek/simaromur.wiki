@@ -1,9 +1,9 @@
-# Exploring Símarómur's functionality 
+# Skoða viðbótarvirkni sem Símarómur hefur uppá að bjóða.
 
-## Check out Símarómur's different set of voices available
+## Skoðaðu mismunandi raddir sem Símarómur býður upp á.
 
 <img src="https://tinypic.host/images/2022/09/29/Add-a-heading-1.png" alt="drawing">
 
-## View the device and software settings and give feedback to help improve the app.
+## Þú getur skoðað upplýsingar um tækið og forritið og einnig gefið okkur endurgjöf til að hjálpa okkur að betrumbæta forritið.
 
 <img src="https://tinypic.host/images/2022/09/29/Untitled-design-1.png" alt="drawing">

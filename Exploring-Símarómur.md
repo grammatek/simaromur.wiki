@@ -1,9 +1,9 @@
-# 
+# Exploring Símarómur's functionality 
 
-## 1 
+## Check out Símarómur's different set of voices available
 
-<img src="https://i.postimg.cc/xjs3ZBMc/Untitled-design-1.png" alt="drawing">
+<img src="https://tinypic.host/images/2022/09/29/Add-a-heading-1.png" alt="drawing" height="640">
 
-## 2
+## View the device and software settings and give feedback to help improve the app.
 
-<img src="https://i.postimg.cc/tJDSvTyT/Add-a-heading-1.png" alt="drawing" width="980"/>
+<img src="https://tinypic.host/images/2022/09/29/Untitled-design-1.png" alt="drawing" height="640">

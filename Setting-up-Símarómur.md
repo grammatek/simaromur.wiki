@@ -4,7 +4,7 @@
 
 <img src="https://i.postimg.cc/XYhTQcCZ/Leita-u-Play-Store-eftir-S-mar-mur.png" alt="drawing" width="980"/>
 
-## 2. Follow the instructions to enable the screen reader on your device. 
+## 2. Go to Accessibility under settings and enable TalkBack. Then go through the TalkBack Tutorial.
 
 <img src="https://i.postimg.cc/vZBgw9ZL/Add-a-heading.png" alt="drawing" width="980"/>
 

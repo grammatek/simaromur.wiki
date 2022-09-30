@@ -2,8 +2,8 @@
 
 ## Skoðaðu mismunandi raddir sem Símarómur býður upp á.
 
-<img src="https://tinypic.host/images/2022/09/29/Add-a-heading-1.png" alt="drawing">
+![View language](https://github.com/grammatek/simaromur/blob/master/.github/images/wiki/Additional%20Functionality%20Simaromur/1_view_languages.png)
 
 ## Þú getur skoðað upplýsingar um tækið og forritið og einnig gefið okkur endurgjöf til að hjálpa okkur að betrumbæta forritið.
 
-<img src="https://tinypic.host/images/2022/09/29/Untitled-design-1.png" alt="drawing">
+![About Simaromur](https://github.com/grammatek/simaromur/blob/master/.github/images/wiki/Additional%20Functionality%20Simaromur/2_about_simaromur.png)
